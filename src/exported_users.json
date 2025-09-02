@@ -1,0 +1,58 @@
+[
+    {
+        "guid": "e6b50c8379a5a3c46cf7f119c6e7f0135ea44bf3e00f864488952d17806913c8",
+        "password": 1111,
+        "role": 1,
+        "name": "Nano Innovation Labs",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    },
+    {
+        "guid": "7b115e2d6faed6bce597ce1157175e8019074e6b038ff7e4b54368a5fafa9a67",
+        "password": 1223,
+        "role": 2,
+        "name": "Schemia Manufacture",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    },
+    {
+        "guid": "3cc841e962d49ede0890f97568af2d85305082d78324eed3a03744b0aac3f29f",
+        "password": 2222,
+        "role": 3,
+        "name": "Med Distribution",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    },
+    {
+        "guid": "a206186eef90a5f90bfe88a32674d4c8a38969a8338c8553fcd78f6bcfe35e2a",
+        "password": 1155,
+        "role": 5,
+        "name": "Pharma Transit",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    },
+    {
+        "guid": "bdc6c45c6b8bd8f1c54800a3390495ff7237b0615f97fa56ddb878bd691c23cd",
+        "password": 2255,
+        "role": 4,
+        "name": "Swift Transit",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    },
+    {
+        "guid": "30c918bff54fd7e1f22776e05ac58403111058bf7e1a6d0fa7b0393f0a9752bf",
+        "password": 1188,
+        "role": 6,
+        "name": "Life Line",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    },
+    {
+        "guid": "431edc2e12ceaacec945202d6447c5a15185a864236c1c43a66f587fa5b88182",
+        "password": 9898,
+        "role": 7,
+        "name": "Vitality Vault",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    },
+    {
+        "guid": "c7e130f656611da1d66071cf7ce81f908266e3c7b3bf1a314bd9bf51cdfae38b",
+        "password": 7744,
+        "role": 8,
+        "name": "Mridula Gopal",
+        "address": "0x64Ac9D9100Ed73Bd8440e5C71CE599A5F29e0223"
+    }
+]

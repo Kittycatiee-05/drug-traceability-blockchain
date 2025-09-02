@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <header class="bg-gray-800 text-white p-4 shadow-md">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a class="text-2xl font-bold" href="#">Drug Traceability Demo</a>
+            <ul class="flex space-x-4 text-lg">
+                <li><a href="/labdashboard" class="text-blue-400 font-semibold">Dashboard</a></li>
+                <li><a href="/viewlabmanufacturers" class="hover:text-blue-400">View Manufacturers</a></li>
+                <li><a href="/viewFeedbackslab" class="hover:text-blue-400">View Feedbacks</a></li>
+                <li><a href="/logout" class="hover:text-blue-400">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="bg-white p-8 rounded-lg shadow-xl w-full max-w-lg">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Lab Dashboard</h2>
+            <h3 class="text-xl font-semibold text-center text-purple-700 mb-6">Sanctioning Drug to the Manufacturer for production</h3>
+            <form action="/shareFormula" method="POST" class="space-y-4">
+                <div>
+                    <label for="manu_name" class="block text-sm font-medium text-gray-700">Enter Manufacturer Name:</label>
+                    <input type="text" id="manu_name" name="manu_name" placeholder="Enter Manufacturer Name" required
+                        class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                </div>
+                <div>
+                    <label for="walletaddr" class="block text-sm font-medium text-gray-700">Enter Manufacturer Wallet Address:</label>
+                    <input type="text" id="walletaddr" name="walletaddr" placeholder="Enter Wallet Address" required
+                        class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                </div>
+                <div>
+                    <label for="mformula" class="block text-sm font-medium text-gray-700">Formula to share:</label>
+                    <input type="text" id="mformula" name="mformula" placeholder="Enter formula to share" required
+                        class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                </div>
+                <div class="pt-4">
+                    <button type="submit"
+                        class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                        Share
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
