@@ -1,5 +1,5 @@
-const register = artifacts.require("register");
+const TestingLab = artifacts.require("TestingLab");
 
 module.exports = function (deployer) {
-  deployer.deploy(register);
+  deployer.deploy(TestingLab);
 };

@@ -1,5 +1,5 @@
-const Migrations = artifacts.require("Migrations");
+const UserRegistry = artifacts.require("UserRegistry");
 
 module.exports = function (deployer) {
-  deployer.deploy(Migrations);
+  deployer.deploy(UserRegistry);
 };

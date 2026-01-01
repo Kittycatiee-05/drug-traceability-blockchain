@@ -35,19 +35,19 @@
                     <label for="lotlabform" class="block text-sm font-medium text-gray-700">Select the drug that you want to distribute:</label>
                     <select id="lotlabform" name="lotlabform" required
                         class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
-                        {% if dashboard_data1 %}
-                            {% for row in dashboard_data1 %}
-                                <option>{{ row[0] }}</option>
-                            {% endfor %}
-                        {% else %}
-                            <option disabled>No drugs available</option>
-                        {% endif %}
+                        {% for item in dashboard_data1 %}
+                            <option value="{{ item[0] }}">{{ item[0] }}</option>
+                        {% endfor %}
                     </select>
                 </div>
                 <div>
-                    <label for="retailerid" class="block text-sm font-medium text-gray-700">To which retailer you want to distribute</label>
-                    <input type="text" id="retailerid" name="retailerid" placeholder="Enter Retailer Wallet" required
+                    <label for="retailerid" class="block text-sm font-medium text-gray-700">Select Retailers Username</label>
+                    <select id="retailerid" name="retailerid" required
                         class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        {% for name in retailers_names %}
+                            <option value="{{ name }}">{{ name }}</option>
+                        {% endfor %}
+                    </select>
                 </div>
                 <div>
                     <label for="lotpillcount" class="block text-sm font-medium text-gray-700">Enter number of pills you want to distribute</label>

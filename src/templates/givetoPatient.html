@@ -6,6 +6,8 @@
     <title>Give to Patient</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='Favicon.png') }}">
+
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -40,10 +42,19 @@
                     </select>
                 </div>
                 <div>
+                    <label for="patientId" class="block text-sm font-medium text-gray-700">Select Patient Username</label>
+                    <select id="patientId" name="patientId" required
+                        class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        {% for name in patient_names %}
+                            <option value="{{ name }}">{{ name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <!--<div>
                     <label for="patientId" class="block text-sm font-medium text-gray-700">To which patient you want to allocate</label>
                     <input type="text" id="patientId" name="patientId" placeholder="Enter Patient Id" required
                         class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
-                </div>
+                </div>-->
                 <div>
                     <label for="lotpillcount" class="block text-sm font-medium text-gray-700">Enter number of pills you want to allocate</label>
                     <input type="number" id="lotpillcount" name="lotpillcount" placeholder="Enter Number of pills you want to give" required

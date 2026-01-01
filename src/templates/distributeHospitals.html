@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Distribute to Hospitals</title>
+    <title>Warehouse T Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='Favicon.png') }}">
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -19,7 +20,7 @@
             <a class="text-2xl font-bold" href="#">Drug Traceability Demo</a>
             <ul class="flex space-x-4 text-lg">
                 <li><a href="/waretdashboard" class="hover:text-blue-400">Dashboard</a></li>
-                <li><a href="/distributeHospitals" class="text-blue-400 font-semibold">Distribute to Hospitals</a></li>
+                <li><a href="/distributeHospital" class="text-blue-400 font-semibold">Distribute to Hospitals</a></li>
                 <li><a href="/distributeRetailers" class="hover:text-blue-400">Distribute to Retailers</a></li>
                 <li><a href="/viewDistribution" class="hover:text-blue-400">View Distribution</a></li>
                 <li><a href="/logout" class="hover:text-blue-400">Logout</a></li>
@@ -35,15 +36,19 @@
                     <label for="lotlabform" class="block text-sm font-medium text-gray-700">Select the drug that you want to distribute:</label>
                     <select id="lotlabform" name="lotlabform" required
                         class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
-                        {% for i in range(0, len1) %}
-                        <option>{{ dashboard_data1[i][0] }}</option>
+                        {% for item in dashboard_data1 %}
+                            <option value="{{ item[0] }}">{{ item[0] }}</option>
                         {% endfor %}
                     </select>
                 </div>
                 <div>
-                    <label for="hospitalid" class="block text-sm font-medium text-gray-700">To which hospital you want to distribute</label>
-                    <input type="text" id="hospitalid" name="hospitalid" placeholder="Enter Hospital Wallet" required
+                    <label for="hospitalid" class="block text-sm font-medium text-gray-700">Select Hospital Username</label>
+                    <select id="hospitalid" name="hospitalid" required
                         class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        {% for name in hospital_names %}
+                            <option value="{{ name }}">{{ name }}</option>
+                        {% endfor %}
+                    </select>
                 </div>
                 <div>
                     <label for="lotpillcount" class="block text-sm font-medium text-gray-700">Enter number of pills you want to distribute</label>

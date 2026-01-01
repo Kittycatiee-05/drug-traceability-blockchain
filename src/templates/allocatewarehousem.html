@@ -6,6 +6,7 @@
     <title>Manufacturer Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='Favicon.png') }}">
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -38,9 +39,13 @@
                         class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
                 </div>
                 <div>
-                    <label for="lotwarem" class="block text-sm font-medium text-gray-700">Enter Warehouse M Wallet Address</label>
-                    <input type="text" id="lotwarem" name="lotwarem" placeholder="Enter Warehouse M Wallet" required
+                    <label for="lotwarem" class="block text-sm font-medium text-gray-700">Select Warehouse M</label>
+                    <select id="lotwarem" name="lotwarem" required
                         class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        {% for warehouse in warehouses_data %}
+                            <option value="{{ warehouse.name }}">{{ warehouse.name }}</option>
+                        {% endfor %}
+                    </select>
                 </div>
                 <div class="pt-4">
                     <button type="submit"
